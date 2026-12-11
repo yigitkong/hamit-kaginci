@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hamit Kağıncı — POMEM, PAEM, Sahil Güvenlik &amp; Jandarma Hazırlık Koçluğu</title>
+  <meta name="description" content="POMEM, PAEM, Sahil Güvenlik ve Jandarma fiziki yeterlilik, parkur ve kondisyon hazırlığı için Hamit Kağıncı ile kişiye özel planlama, haftalık analiz ve 1:1 koçluk.">
+  <meta name="theme-color" content="#121511">
+  <link rel="icon" type="image/svg+xml" href="assets/images/hk-logo.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&subset=latin,latin-ext&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ======================================================================
+       GLOBAL STICKY HEADER (Minimal, Sıfır Dikkat Dağıtıcı)
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#ust" class="brand" aria-label="Hamit Kağıncı Ana Sayfa">
+        <span class="brand__mark">
+          <img src="assets/images/hk-logo.svg" alt="Hamit Kağıncı Logo" class="brand__logo-img" width="38" height="38">
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">HAMİT KAĞINCI</span>
+          <span class="brand__handle">FİZİKİ YETERLİLİK KOÇLUĞU</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Bölüm bağlantıları">
+        <a href="#sistem">Sistem</a>
+        <a href="#paketler">Paketler</a>
+        <a href="#sss">SSS</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://www.instagram.com/sporcukuryee" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram" title="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="#hazirlik-testi" class="btn btn-tactical-secondary btn--sm">Hazırlık Analizi</a>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <main id="ust">
+    <!-- ====================================================================
+         AŞAMA 1 — COLD: HERO ("SAHA BRİFİNGİ AÇILIŞI")
+         ==================================================================== -->
+    <section class="hero bg-tactical-grid" id="heroSection">
+      <div class="hero__bg" aria-hidden="true">
+        <img
+          src="assets/images/hero-tactical-track.jpg"
+          alt=""
+          class="hero__bg-img"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        >
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__status-pill">
+            <span class="eyebrow-dot eyebrow-dot--ready" aria-hidden="true"></span>
+            <span>POMEM · PAEM · SAHİL GÜVENLİK · JANDARMA</span>
+          </div>
+
+          <h1 class="h1">
+            Sınav Günü Şansa Bırakılmaz.<br>
+            <span class="hero__title-highlight">Fiziki Yeterliliğe Sistemle Hazırlan.</span>
+          </h1>
+
+          <p class="lead">
+            İşten, vardiyadan ya da KPSS’den çıkıp rastgele koşarak nefesini tüketme.
+            Hayatına oturan, haftalık analiz ve revizeyle ilerleyen 1:1 hazırlık sistemiyle sakatlanmadan saniyeni düşür.
+          </p>
+
+          <!-- Mobilde CTA İlk Ekranda (Above-the-Fold) Görünür -->
+          <div class="hero__actions">
+            <a href="#hazirlik-testi" class="btn btn-tactical-primary" id="heroQuizCta">
+              <span>45 Saniyede Hazırlık Analizi Yap</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#paketler" class="btn btn-tactical-ghost">
+              <span>Paketleri İncele</span>
+            </a>
+          </div>
+
+          <!-- Hızlı Branş Seçici (Tüm Funnel ile Çift Yönlü Senkron) -->
+          <div class="hero__branch-picker" role="group" aria-labelledby="heroBranchLabel">
+            <div class="hero__branch-label" id="heroBranchLabel">
+              <span>Hedef Branşını Seç · Sayfayı Sana Göre Ayarla</span>
+              <span class="hero__branch-selected-tag" id="heroSelectedBranchLabel">SEÇİLİ: POMEM</span>
+            </div>
+            <div class="branch-grid">
+              <button type="button" class="branch-chip is-active" data-branch-select="POMEM" aria-pressed="true">
+                <span class="branch-chip__dot" aria-hidden="true"></span>POMEM
+              </button>
+              <button type="button" class="branch-chip" data-branch-select="PAEM" aria-pressed="false">
+                <span class="branch-chip__dot" aria-hidden="true"></span>PAEM
+              </button>
+              <button type="button" class="branch-chip" data-branch-select="Sahil Güvenlik" aria-pressed="false">
+                <span class="branch-chip__dot" aria-hidden="true"></span>SAHİL GÜV.
+              </button>
+              <button type="button" class="branch-chip" data-branch-select="Jandarma" aria-pressed="false">
+                <span class="branch-chip__dot" aria-hidden="true"></span>JANDARMA
+              </button>
+            </div>
+          </div>
+
+          <div class="hero__trust-strip">
+            <span><strong>✓</strong> Ücretsiz Ön Değerlendirme</span>
+            <span><strong>✓</strong> Hemen Ödeme Alınmaz</span>
+            <span><strong>✓</strong> Kadın &amp; Erkek Standartlarına Uygun</span>
+          </div>
+        </div>
+
+        <!-- Sağ Sistem Özet Paneli (Masaüstü — Cold aşamada erken fiyat sızıntısı yok) -->
+        <aside class="hero__briefing-card" aria-label="Koçluk Sistemi Kısa Özet">
+          <div class="briefing-card__head">
+            <span>SİSTEM ÖZETİ // HAMİT KAĞINCI</span>
+            <span class="briefing-card__badge">KONTENJAN AÇIK</span>
+          </div>
+          <ul class="briefing-card__list">
+            <li class="briefing-card__item">
+              <span class="briefing-card__num">01</span>
+              <div>
+                <strong>Sıfır Şablon, Tam Kişisel Plan</strong>
+                <p>İş, vardiya, KPSS veya okul saatine, mevcut kondisyonuna ve VKİ (18–27) durumuna göre hazırlanır.</p>
+              </div>
+            </li>
+            <li class="briefing-card__item">
+              <span class="briefing-card__num">02</span>
+              <div>
+                <strong>Haftalık Analiz ve Revize</strong>
+                <p>Her hafta performans verilerin incelenir; duraksama veya zorlanma görüldüğünde yeni hafta güncellenir.</p>
+              </div>
+            </li>
+            <li class="briefing-card__item">
+              <span class="briefing-card__num">03</span>
+              <div>
+                <strong>İhtiyacına Göre İki Takip Seviyesi</strong>
+                <p>Kendi disiplinini yönetene plan + haftalık revize; tam destek isteyene haftalık 15 dk görüntülü analiz + 7/24 WhatsApp takibi.</p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AŞAMA 2 — COLD → WARM: SAHA GERÇEKLİĞİ
+         ==================================================================== -->
+    <section class="section" id="gerceklik">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>01 // SAHA GERÇEKLİĞİ</span>
+          </div>
+          <h2 class="h2">Çoğu Aday İstemediği İçin Değil, Plansız Hazırlandığı İçin Elenir.</h2>
+          <p class="lead">
+            Fiziki yeterlilik sınavlarında elenen adayların çoğu emek vermeyenler değil; yanlış şeye, yanlış zamanda ve ölçmeden yüklenenlerdir.
+          </p>
+        </div>
+
+        <div class="risk-grid">
+          <article class="risk-card">
+            <span class="risk-card__code">RİSK-01 // YANLIŞ YÜKLENME</span>
+            <h3 class="h3 risk-card__title">Branşla İlgisiz Program &amp; +2 Sn Cezalar</h3>
+            <p class="risk-card__body">
+              Standart salon antrenmanı ya da sadece düz koşu parkur saniyesini düşürmez. 30/20 kg ağırlık sonrası nabız tavan yaptığında yapılan tek bir engel veya duba hatası +1/+2 sn cezayla barajın dışına atar.
+            </p>
+          </article>
+
+          <article class="risk-card">
+            <span class="risk-card__code">RİSK-02 // SON DAKİKA PANİĞİ</span>
+            <h3 class="h3 risk-card__title">İlan Çıkınca Aşırı Yüklenip Sakatlanmak</h3>
+            <p class="risk-card__body">
+              Aylarca plansız gidip sınav yaklaşınca her gün sert zeminde koşmak; kaval kemiği (shin splint), diz ve bel sakatlığı getirir. Birçok aday kondisyondan değil, yanlış yüklenmeden sınavı kenardan izler.
+            </p>
+          </article>
+
+          <article class="risk-card">
+            <span class="risk-card__code">RİSK-03 // ÖLÇÜMSÜZ TEKRAR</span>
+            <h3 class="h3 risk-card__title">Komisyon Standardını ve VKİ'yi Gözden Kaçırmak</h3>
+            <p class="risk-card__body">
+              Evde sayılan şınav sınavda nizami bulunmayabilir, 400m koşuda ilk 150 metrede bilinçsiz basmak son düzlükte bacakları kilitler. VKİ 18–27 dengesi güç kaybetmeden yönetilmezse parkura çıkamadan elenilir.
+            </p>
+          </article>
+
+          <article class="risk-card">
+            <span class="risk-card__code">RİSK-04 // SÜRDÜRÜLEMEZLİK</span>
+            <h3 class="h3 risk-card__title">İş ve Vardiya Düzenine Uymayan Kopya Planlar</h3>
+            <p class="risk-card__body">
+              Günde 10 saat çalışan, vardiyaya giden veya KPSS hazırlanan birine boş vakti bol sporcu programı verilmez. Hayata uymayan plan 2. haftada kopar ve aday sınava başladığı yerde girer.
+            </p>
+          </article>
+        </div>
+
+        <div class="reality-bridge">
+          <p>Sorun iradenin zayıf olması değil; elinde günlük hayatına oturan, veriye dayalı ve seni her hafta kontrol eden bir sistem bulunmaması.</p>
+          <a href="#hazirlik-testi" class="inline-link">Mevcut Seviyeni 45 Saniyede Ölç →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AŞAMA 3 — WARM (MİKRO-FUNNEL): 45 SANİYELİK HAZIRLIK ANALİZİ
+         ==================================================================== -->
+    <section class="section bg-tactical-camo" id="hazirlik-testi">
+      <div class="container container--narrow">
+        <div class="section-header section-header--center">
+          <div class="section-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>02 // 45 SN SAHA HAZIRLIK ANALİZİ</span>
+          </div>
+          <h2 class="h2">Hangi Seviyedesin? Hangi Takip Sana Uygun?</h2>
+          <p class="lead">
+            5 kısa soruya tek dokunuşla yanıt ver; hedef branşına, kalan sürene ve günlük tempona göre öncelik profilini ve sana uygun koçluk seviyesini anında gör.
+          </p>
+        </div>
+
+        <div class="quiz-shell tactical-brackets" id="quizContainer" aria-live="polite">
+          <!-- JS tarafından dinamik doldurulur -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AŞAMA 4 — WARM: OTORİTE — HAMİT KAĞINCI
+         ==================================================================== -->
+    <section class="section" id="koc">
+      <div class="container">
+        <div class="coach-grid">
+          <!--
+            NOT (Hamit Kağıncı): Canlıya alırken aşağıda kendi gerçek yüzlü/saha fotoğrafınızı
+            assets/images/hamit-kaginci.jpg olarak ekleyip src yolunu güncellemeniz güveni katlar.
+          -->
+          <div class="coach-media tactical-brackets">
+            <img
+              src="assets/images/coach-field-discipline.jpg"
+              alt="Hamit Kağıncı saha antrenman disiplini"
+              width="900"
+              height="1200"
+              loading="lazy"
+            >
+            <div class="coach-media__tag">
+              <div class="coach-media__id">
+                <span>KOÇ // SAHA DİSİPLİNİ</span>
+                <strong>HAMİT KAĞINCI</strong>
+              </div>
+              <a href="https://www.instagram.com/sporcukuryee" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram" title="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="coach-story">
+            <div class="section-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>03 // KOÇUNU TANI</span>
+            </div>
+            <h2 class="h2" style="margin-bottom: 18px;">Masa Başından Değil, Yoğun Hayatın İçinden Gelen Disiplin.</h2>
+
+            <p>
+              Ben <strong>Hamit Kağıncı</strong>.
+            </p>
+            <p>
+              Yoğun mesai, gün boyu hareket ve fiziksel yorgunluk içinde spor disiplinini bizzat sürdürmek bana tek bir gerçeği net öğretti: <strong>İdeal şartlar kendiliğinden gelmez.</strong>
+            </p>
+            <p>
+              Piyasadaki çoğu program günde saatlerce boş vakti olan insanlar varmış gibi yazılır. Oysa POMEM, PAEM, Sahil Güvenlik ve Jandarma adaylarının büyük bölümü bir yandan çalışıyor, vardiyaya gidiyor ya da KPSS temposunda hazırlanıyor. Gerçek hayatın yoğunluğu içinde test ettiğim kondisyon, dayanıklılık ve planlama disiplinini; parkur ve fiziki yeterlilik standartlarına uyarlayarak birebir sistem haline getirdim.
+            </p>
+
+            <blockquote class="coach-quote">
+              “Süslü motivasyon sözleri veya gerçek dışı kazanma vaatleri yok. Mevcut seviyeni net tespit eder, hayatına oturan gerçekçi ama tavizsiz bir plan kurar ve her hafta verine göre revize ederek seni sınav sabahına hazırlarız.”
+            </blockquote>
+
+            <div class="pillars-strip">
+              <div class="pillar-item">
+                <div class="pillar-item__tag">İLKE 01</div>
+                <strong>Hayata Uyan Sistem</strong>
+                <p>İdeal senaryolar için değil; senin iş, vardiya, okul ve imkanların içinde çalışan net plan.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-item__tag">İLKE 02</div>
+                <strong>Veriye Dayalı Revize</strong>
+                <p>Tahminle değil; haftalık süre, tekrar, VKİ ve yorgunluk analiziyle sürekli güncellenen yüklenme.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-item__tag">İLKE 03</div>
+                <strong>Açık ve Dürüst İletişim</strong>
+                <p>İhtiyacın olmayan paketi satmaya çalışmayan, eksiğini doğrudan söyleyen şeffaf koçluk.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AŞAMA 5 — WARM: 4 BRANŞ PARKUR & FYT HAZIRLIK ODAĞI
+         ==================================================================== -->
+    <section class="section bg-tactical-camo" id="branslar">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>04 // BRANŞINA ÖZEL HAZIRLIK ODAĞI</span>
+          </div>
+          <h2 class="h2">Her Alımın Parkuru, Süresi ve Fiziksel Talebi Farklıdır.</h2>
+          <p class="lead">
+            Hedef branşını seç; sınav gününde seni gerçekten eleyen detaylara ve antrenman planında neye odaklandığımıza bak.
+          </p>
+        </div>
+
+        <div class="branch-tabs" role="tablist" aria-label="Hedef branşlar">
+          <button type="button" class="branch-tab is-active" role="tab" aria-selected="true" data-branch-tab="POMEM">POMEM</button>
+          <button type="button" class="branch-tab" role="tab" aria-selected="false" data-branch-tab="PAEM">PAEM</button>
+          <button type="button" class="branch-tab" role="tab" aria-selected="false" data-branch-tab="Sahil Güvenlik">SAHİL GÜVENLİK</button>
+          <button type="button" class="branch-tab" role="tab" aria-selected="false" data-branch-tab="Jandarma">JANDARMA</button>
+        </div>
+
+        <div class="branch-panel" id="branchPanel" role="tabpanel">
+          <!-- JS tarafından seçili branşa göre doldurulur -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AŞAMA 6 — WARM → HOT: 4 ADIMLI SİSTEM + ÖRNEK HAFTALIK AKIŞ + FİLTRE
+         ==================================================================== -->
+    <section class="section" id="sistem">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>05 // SİSTEM NASIL İŞLER?</span>
+          </div>
+          <h2 class="h2">Parayı Alıp Kaybolan Şablon Yok. Şeffaf ve Ölçülebilir Takip Var.</h2>
+          <p class="lead">
+            Başladığın ilk günden sınav haftasına kadar sürecin her adımı nettir; ne yapacağını ve ne zaman revize alacağını baştan bilirsin.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-card__num">01</div>
+            <div>
+              <h3 class="h3">Ön Değerlendirme &amp; Profil</h3>
+              <p>Hedef branşın, kalan süren, boy-kilo (VKİ), mevcut kondisyonun, hassas eklemlerin ve günlük çalışma/okul saatlerin çıkarılır.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-card__num">02</div>
+            <div>
+              <h3 class="h3">Sana Özel Plan Kurulumu</h3>
+              <p>Salonda, parkta veya evde elindeki imkanlara göre haftalık antrenman ve kondisyon yüklemen sıfırdan hazırlanır.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-card__num">03</div>
+            <div>
+              <h3 class="h3">Haftalık İlerleme &amp; Analiz</h3>
+              <p>Her hafta sonunda süre, tekrar, kilo, yorgunluk ve varsa form videoların incelenir; nerede zaman kaybettiğin tespit edilir.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-card__num">04</div>
+            <div>
+              <h3 class="h3">Plan Revizesi &amp; Zirve Çıkış</h3>
+              <p>Gelişimine göre yeni haftanın şiddeti ve teknik odağı revize edilir. Sınav yaklaştıkça sakatlıksız en yüksek performans hedeflenir.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Örnek 1 Haftalık Takip Akışı + Disiplin Filtresi -->
+        <div class="proof-grid">
+          <div class="weekly-blueprint">
+            <div class="weekly-blueprint__head">
+              <span class="weekly-blueprint__tag">ÖRNEK 1 HAFTALIK SÜREÇ AKIŞI // ŞEFFAF ÖNİZLEME</span>
+              <span class="weekly-blueprint__note">GERÇEK TAKİP RİTMİ</span>
+            </div>
+            <div class="blueprint-rows">
+              <div class="blueprint-row">
+                <div class="blueprint-row__day">PAZARTESİ</div>
+                <div class="blueprint-row__body">
+                  <strong>Revize Edilmiş Haftalık Plan Yayını</strong>
+                  <span>Vardiya/okul saatine göre 45–60 dk branş odaklı kuvvet, çeviklik ve koşu dağılımı telefonundan takip edeceğin net tablo halinde iletilir.</span>
+                </div>
+              </div>
+              <div class="blueprint-row">
+                <div class="blueprint-row__day">SAL – CMT</div>
+                <div class="blueprint-row__body">
+                  <strong>Saha / Salon / Ev Uygulaması &amp; Veri Kaydı</strong>
+                  <span>Süre, tekrar ve yorgunluk notlarını tutarsın; kritik hareketlerde kısa form videosu çekersin.</span>
+                </div>
+              </div>
+              <div class="blueprint-row">
+                <div class="blueprint-row__day">PAZAR</div>
+                <div class="blueprint-row__body">
+                  <strong>Haftalık Rapor, Analiz ve Yeni Hafta Revizesi</strong>
+                  <span>Hamit Kağıncı tüm haftanı inceler, teknik/tempo eksiklerini yazılı ve sesli analizle raporlar, yeni haftayı günceller.</span>
+                </div>
+              </div>
+              <div class="blueprint-row blueprint-row--vip">
+                <div class="blueprint-row__day">YAKIN TAKİP EK</div>
+                <div class="blueprint-row__body">
+                  <strong>Haftalık 15 Dk Görüntülü Analiz + 7/24 WhatsApp</strong>
+                  <span>Sohbet değil; verilerin üzerinden nokta atışı yüz yüze analiz ve gün içi aksaklık, ağrı ya da vardiya değişiminde anında destek.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-box">
+            <div>
+              <div class="filter-col__title filter-col__title--yes">
+                <span>●</span> KİMLER İÇİN UYGUN?
+              </div>
+              <ul class="filter-list filter-list--yes">
+                <li>POMEM, PAEM, Sahil Güvenlik veya Jandarma hedefi net olan kadın ve erkek adaylar</li>
+                <li>Gündüz çalışıp/okuyup elindeki kısıtlı vakti en verimli kullanmak isteyenler</li>
+                <li>Haftalık rapor verip programa sadık kalmaya hazır, disiplinli çalışmak isteyenler</li>
+                <li>Sıfırdan başlayıp sakatlanmadan baraj üstüne çıkmak veya saniyesini 90–100 puan bandına çekmek isteyenler</li>
+              </ul>
+            </div>
+
+            <div style="border-top: 1px solid var(--border-subtle); padding-top: 16px;">
+              <div class="filter-col__title filter-col__title--no">
+                <span>●</span> KİMLER İÇİN UYGUN DEĞİL?
+              </div>
+              <ul class="filter-list filter-list--no">
+                <li>Çalışmadan “kesin kazanma garantisi” veya mucize formül arayanlar</li>
+                <li>Programı uygulamadan, haftalık veri paylaşmadan sonuç bekleyenler</li>
+                <li>Her gün bahane üretip disiplin kurmaya niyeti olmayanlar</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AŞAMA 7 — HOT: KOÇLUK PAKETLERİ (5.000 TL vs 10.000 TL)
+         ==================================================================== -->
+    <section class="section bg-tactical-camo" id="paketler">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="section-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>06 // KOÇLUK PAKETLERİ &amp; ÜCRETLER</span>
+          </div>
+          <h2 class="h2">İhtiyacına Uygun Takip Seviyesini Seç.</h2>
+          <p class="lead">
+            İki pakette de kişiye özel planlama ve haftalık analiz/revize standarttır. Aradaki fark, süreç boyunca ne kadar yakın iletişim ve birebir analize ihtiyaç duyduğundur.
+          </p>
+        </div>
+
+        <div class="value-anchor-bar">
+          <strong>Gerçekçi hesap:</strong> Plansız hazırlıkla parkurda 2 saniye ceza ya da VKİ sınırında kalmak, bir adaya en az <strong>1 tam yıl</strong> kaybettirir. Haftada 3 gün birebir salon PT dersleri bugün aylık <strong>18.000–25.000 ₺</strong> bandındadır; burada tüm haftanı, kondisyonunu ve gelişimini yöneten sistemli 1:1 koçluk alırsın.
+        </div>
+
+        <div class="pricing-grid">
+          <!-- PAKET 1: 5.000 TL / AY -->
+          <article class="plan-card" id="planCardStandard" data-plan-card="Saha Planı (5.000 TL/Ay)">
+            <div class="plan-card__body">
+              <div class="plan-card__badges">
+                <span class="plan-badge plan-badge--standard">PAKET 01 // SİSTEM &amp; REVİZE</span>
+                <span class="plan-badge plan-badge--recommended">✓ ANALİZİNE GÖRE ÖNERİLEN</span>
+              </div>
+
+              <h3 class="h3 plan-card__title">SAHA PLANI</h3>
+              <p class="plan-card__subtitle">
+                Net bir yol haritası ve haftalık profesyonel kontrolle kendi disiplinini yönetmek isteyen adaylar için.
+              </p>
+
+              <div class="plan-price">
+                <span class="plan-price__amount">5.000 ₺</span>
+                <span class="plan-price__period">/ AYLIK</span>
+                <span class="plan-price__tag">TAAHHÜTSÜZ · AYLIK</span>
+              </div>
+
+              <ul class="plan-features">
+                <li class="plan-features__item--yes">
+                  <span class="plan-features__icon" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>Kişiye Özel Plan Hazırlama</strong>
+                    <small>Hedef branşına, mevcut seviyene, iş/okul saatine ve ev, park ya da salon imkanlarına göre sıfırdan hazırlanır.</small>
+                  </div>
+                </li>
+                <li class="plan-features__item--yes">
+                  <span class="plan-features__icon" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>Haftalık İlerleme, Analiz ve Revize</strong>
+                    <small>Her hafta süre, tekrar, kilo ve gönderdiğin form verileri incelenir; programın yeni haftaya göre revize edilir.</small>
+                  </div>
+                </li>
+                <li class="plan-features__item--yes">
+                  <span class="plan-features__icon" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>VKİ &amp; Sakatlık Koruyucu Yüklenme Düzeni</strong>
+                    <small>Boy-kilo sınırına (18–27) uyumlu sürdürülebilir yönlendirme ve diz/kaval/bel koruyucu kademeli artış.</small>
+                  </div>
+                </li>
+                <li class="plan-features__item--no">
+                  <span class="plan-features__icon" aria-hidden="true">—</span>
+                  <div>
+                    <strong>Haftalık 15 Dakika Görüntülü Görüşme Analiz</strong>
+                    <small>Birebir Yakın Takip paketinde dahildir.</small>
+                  </div>
+                </li>
+                <li class="plan-features__item--no">
+                  <span class="plan-features__icon" aria-hidden="true">—</span>
+                  <div>
+                    <strong>7/24 WhatsApp Desteği</strong>
+                    <small>Birebir Yakın Takip paketinde dahildir.</small>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="plan-fit">
+                <strong>KİM SEÇMELİ?</strong>
+                Kendi antrenman disiplinini kurabilen, gün içi anlık mesajlaşmaya ihtiyaç duymadan doğru plan ve haftalık düzenli analiz/revizeyle ilerleyebilen adaylar.
+              </div>
+
+              <button
+                type="button"
+                class="btn btn-tactical-secondary btn--full"
+                data-select-package="Saha Planı (5.000 TL/Ay)"
+              >
+                Saha Planı İçin Ön Başvuru
+              </button>
+              <p class="plan-micro-note">Ön başvuru ücretsizdir • Hemen ödeme alınmaz</p>
+            </div>
+          </article>
+
+          <!-- PAKET 2: 10.000 TL / AY -->
+          <article class="plan-card plan-card--vip tactical-brackets" id="planCardVip" data-plan-card="Birebir Yakın Takip (10.000 TL/Ay)">
+            <div class="camo-stripe" aria-hidden="true"></div>
+            <div class="plan-card__body">
+              <div class="plan-card__badges">
+                <span class="plan-badge plan-badge--vip">★ TAM TAKİP · SINIRLI KONTENJAN</span>
+                <span class="plan-badge plan-badge--recommended">✓ ANALİZİNE GÖRE ÖNERİLEN</span>
+              </div>
+
+              <h3 class="h3 plan-card__title">BİREBİR YAKIN TAKİP</h3>
+              <p class="plan-card__subtitle">
+                Hata payını sıfıra indirmek, haftalık yüz yüze görüntülü analiz almak ve süreç boyu 7/24 yanında koç isteyen adaylar için.
+              </p>
+
+              <div class="plan-price">
+                <span class="plan-price__amount">10.000 ₺</span>
+                <span class="plan-price__period">/ AYLIK</span>
+                <span class="plan-price__tag">4 HAFTALIK TAM TAKİP</span>
+              </div>
+
+              <ul class="plan-features">
+                <li class="plan-features__item--vip">
+                  <span class="plan-features__icon" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>Haftalık 15 Dakika Görüntülü Görüşme &amp; Analiz</strong>
+                    <small>Boş sohbet değil; görüşme öncesi gönderdiğin veriler ve videolar üzerinden doğrudan form hataların, saniye kayıpların ve yeni hafta yüklemen değerlendirilir.</small>
+                  </div>
+                </li>
+                <li class="plan-features__item--vip">
+                  <span class="plan-features__icon" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>7/24 WhatsApp Desteği</strong>
+                    <small>Vardiya saatin değiştiğinde, bir bölgen zorlandığında veya parkur/şınav videosu attığında hafta sonunu beklemeden doğrudan ulaşıp aynı gün net dönüş alırsın.</small>
+                  </div>
+                </li>
+                <li class="plan-features__item--yes">
+                  <span class="plan-features__icon" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>Kişiye Özel Plan Hazırlama</strong>
+                    <small>Hedef branşın, mevcut seviyen, VKİ hedefin ve yoğun iş/okul düzenine birebir uyarlanmış tam program.</small>
+                  </div>
+                </li>
+                <li class="plan-features__item--yes">
+                  <span class="plan-features__icon" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>Öncelikli İlerleme Analizi ve Revizeler</strong>
+                    <small>Duraksama, yorgunluk veya seviye sıçramasında hafta sonunu beklemeden plan güncellemesi.</small>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="plan-fit">
+                <strong>KİM SEÇMELİ?</strong>
+                Sınava süresi azalan (1–3 ay), yoğun iş/vardiya temposunda tek başına kopma riski olan veya görüntülü analiz + anlık WhatsApp desteğiyle işi şansa bırakmak istemeyen adaylar.
+              </div>
+
+              <button
+                type="button"
+                class="btn btn-tactical-primary btn--full"
+                data-select-package="Birebir Yakın Takip (10.000 TL/Ay)"
+              >
+                <span>Birebir Yakın Takip İçin Ön Başvuru</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <p class="plan-micro-note">1:1 yakın takip kalitesi için aylık kontenjan sınırlıdır • Önce ön değerlendirme</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="honest-decision-box">
+          <div>
+            <strong>Dürüst Karar Rehberi:</strong> Kendi disiplinini kurabiliyorsan ve düzenli çalışıp haftalık kontrolle ilerleyebilirim diyorsan <strong>5.000 ₺ Saha Planı</strong> senin için fazlasıyla yeterlidir — ihtiyacın olmayan üst paketi kimseye zorlamayız.
+          </div>
+          <div>
+            Aylık şeffaf sistemle ilerlenir; <strong>zorunlu uzun dönem taahhüt yoktur.</strong> Emin değilsen aşağıdaki 30 saniyelik ön başvuruda "Kararsızım, Danışayım" seç, birlikte en doğru pakete karar verelim.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AŞAMA 8 — HOT: İTİRAZ KIRAN SSS (10 GERÇEK ADAY SORUSU)
+         ==================================================================== -->
+    <section class="section" id="sss">
+      <div class="container container--narrow">
+        <div class="section-header section-header--center">
+          <div class="section-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>07 // AKLINDAKİ SORULAR (NET &amp; KAÇAMAKSIZ)</span>
+          </div>
+          <h2 class="h2">Karar Vermeden Önce En Çok Sorulanlar.</h2>
+          <p class="lead">
+            Aylık 5.000 ₺ veya 10.000 ₺ bütçe ayırmadan önce kafandaki her şüphenin açık cevabı.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>Şu an kondisyonum çok düşük, sıfırdan başlıyorum ya da kilom (VKİ) sınırda. Yetişir mi?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Evet, program herkese aynı şablonla verilmez. Sıfırdan başlayan ya da 5 şınavda zorlanan birine ileri seviye yüklenme vermek gelişim değil, sakatlık getirir. Önce temel dayanıklılık, eklem koruması ve doğru hareket formu oturtulur; ardından hedef branşının temposuna kademeli çıkılır.</p>
+              <p>Boy-kilo (VKİ 18–27) sınırındaysan aç kalıp patlayıcı güç kaybetmeden, sürdürülebilir düzenle hedef aralığa inmene göre planlama yapılır.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Gündüz çalışıyorum, yoğun mesai veya vardiyalı işim var. Programa gerçekten uyabilir miyim?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Bu sistem zaten boş vakti bol olanlar için değil, yoğun hayatın içinde sınava hazırlananlar için kuruldu. Ben de o mesainin içinden geliyorum. Haftada kaç günün ve günde 45–60 dakikan hangi saatte müsaitse planın ona göre kurulur; vardiya düzenin değiştiğinde haftalık revizeyle güncellenir.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Spor salonuna yazılmak şart mı? Evde veya parkta ekipmansız olur mu?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Şart değil. Koçluk üstüne ekstra salon masrafı çıkarmak zorunda değilsin. Salona gidiyorsan elindeki imkanlara göre; parkta, koşu pistinde veya evde kısıtlı ekipmanla çalışacaksan mevcut şartlarına göre en yüksek verimi alacak şekilde program hazırlanır.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Beslenme veya diyet listesi dahil mi? Boy-kilo (VKİ) nasıl yönetiliyor?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Kişiye özel tıbbi diyetisyenlik hizmeti verilmez; ancak hedef VKİ aralığına (18–27) güç ve performans kaybetmeden ulaşabilmen için günlük çalışma/bütçe gerçekliğine uyan pratik beslenme düzeni, öğün zamanlaması ve haftalık kilo takibi yönlendirmesi sürecin parçasıdır.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>10.000 ₺ paketteki haftalık 15 dakika görüntülü görüşme gerçekten yetiyor mu?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Evet, çünkü o 15 dakika boş sohbetle geçmez. Görüşme öncesinde gönderdiğin haftalık antrenman verileri, süre/tekrar kayıtları ve form videoları zaten incelenmiş olur. Görüşmede doğrudan teknik hataların, nefes kontrolün, saniye kayıpların ve yeni haftanın yüklenme planı nokta atışı konuşulur.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>7/24 WhatsApp desteği pratikte nasıl işliyor?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Mesai sonrası 20:30'da antrenmana çıkarken "bugün belim hafif sızladı, şu hareketi neyle değiştireyim?", vardiya saatlerin kaydığında veya parkur/şınav videosu gönderip formunu sorduğunda hafta sonunu beklemezsin. Aklına takılan her konuda doğrudan yazabilir, aynı gün içinde net yönlendirme alarak düzenini bozmadan devam edersin.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Online koçlukla parkur ve FYT olur mu? Parkur salonuna gitmem gerekmiyor mu?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Dürüst konuşalım: Sınav öncesinde birkaç kez gerçek ölçülerde parkur denemesi yapmak faydalıdır. Ancak adayların çoğu parkuru bilmediği için değil; 30/20 kg ağırlıktan sonra nefesi kesildiği, bacağı patlayıcı kuvvet üretemediği, nizami şınav/barfiks çıkaramadığı veya sakatlandığı için elenir. Online koçluk haftanın her günü vücudunu o parkura hazır hale getiren motoru kurar; gönderdiğin videolarla saniye ve tekrar çalan hatalarını düzeltiriz.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Ödeme nasıl yapılıyor, program hangi formatta ve ne zaman teslim ediliyor?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Siteden direkt kredi kartı girmezsin. Önce WhatsApp'tan ücretsiz ön değerlendirme yaparız; iki taraf için de uygunsa aylık başlangıç ödemesi (Havale/EFT) sonrası 24–48 saat içinde telefonundan rahatça açıp takip edebileceğin haftalık programın teslim edilir. 5.000 ₺ pakette haftalık ilerleme raporuna yazılı/sesli analiz ve revizeyle dönülür; 10.000 ₺ pakette buna ek olarak haftalık 15 dk görüntülü görüşme ve 7/24 WhatsApp desteği aktif olur.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Sınavı veya parkuru kesin geçme garantisi veriyor musun?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Açık konuşalım: Hayır. Sınav sabahı fotosel çizgisine çıkacak olan sensin; ayrıca alımlarda fiziki yeterlilik dışında sağlık ve sözlü değerlendirme aşamaları da vardır. Sana "%100 kazanma garantisi" veren herkes gerçek dışı konuşuyordur. Garanti ettiğim şey nettir: Branşına uygun sistemli plan, dürüst analiz, düzenli revize ve tavizsiz takip.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Taahhüt var mı? 1 ay deneyip devam etmek istemezsem ne olur?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Zorunlu 3–6 aylık peşin taahhüt yoktur; sistem aylık ilerler. Bir ay boyunca çalışıp sistemden ve kendi ilerleyişinden memnunsan yeni ayı yenilersin, istemezsen devam etmek zorunda değilsin.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AŞAMA 9 — HOT: SON ADIM ÖN BAŞVURU & WHATSAPP DÖNÜŞÜM MODÜLÜ
+         ==================================================================== -->
+    <section class="section bg-tactical-camo" id="on-basvuru">
+      <div class="container">
+        <div class="apply-card tactical-brackets">
+          <div class="section-header" style="margin-bottom: 12px;">
+            <div class="section-eyebrow">
+              <span class="eyebrow-dot eyebrow-dot--ready" aria-hidden="true"></span>
+              <span>08 // SON ADIM · ÜCRETSİZ ÖN DEĞERLENDİRME</span>
+            </div>
+            <h2 class="h2">İlan Açıklandığında Değil, Bugün Hazırlanan Kazanır.</h2>
+            <p class="lead">
+              Bilgilerini 30 saniyede seç; hazır mesajın otomatik oluşsun ve tek tıkla WhatsApp üzerinden Hamit Kağıncı'ya ilet.
+            </p>
+          </div>
+
+          <form id="applicationForm" class="form-grid" novalidate>
+            <div class="field">
+              <label for="applicantName" class="field__label">1. Ad Soyad</label>
+              <input
+                type="text"
+                id="applicantName"
+                name="name"
+                class="field__input"
+                placeholder="Örn: Emre Yılmaz"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <span class="field__label">2. Hedef Branşın</span>
+              <div class="chip-group" role="group" aria-label="Hedef branş seçimi">
+                <button type="button" class="select-chip is-active" data-form-branch="POMEM" aria-pressed="true">POMEM</button>
+                <button type="button" class="select-chip" data-form-branch="PAEM" aria-pressed="false">PAEM</button>
+                <button type="button" class="select-chip" data-form-branch="Sahil Güvenlik" aria-pressed="false">Sahil Güvenlik</button>
+                <button type="button" class="select-chip" data-form-branch="Jandarma" aria-pressed="false">Jandarma</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field__label">3. Mevcut Seviyen</span>
+              <div class="chip-group chip-group--3" role="group" aria-label="Mevcut seviye seçimi">
+                <button type="button" class="select-chip is-active" data-form-level="Sıfırdan başlıyorum" aria-pressed="true">Sıfırdan Başlıyorum</button>
+                <button type="button" class="select-chip" data-form-level="Temelim var, gelişmek istiyorum" aria-pressed="false">Temelim Var</button>
+                <button type="button" class="select-chip" data-form-level="Parkur/FYT derecemi yükseltmek istiyorum" aria-pressed="false">Derece / Saniye Hedefi</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field__label">4. İlgilendiğin Paket</span>
+              <div class="chip-group chip-group--3" role="group" aria-label="Paket seçimi">
+                <button type="button" class="select-chip" data-form-package="Saha Planı (5.000 TL/Ay)" aria-pressed="false">Saha Planı · 5.000 ₺</button>
+                <button type="button" class="select-chip" data-form-package="Birebir Yakın Takip (10.000 TL/Ay)" aria-pressed="false">Birebir Takip · 10.000 ₺</button>
+                <button type="button" class="select-chip is-active" data-form-package="Kararsızım, ön değerlendirmede karar verelim" aria-pressed="true">Kararsızım, Danışayım</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="applicantNote" class="field__label">5. Kısa Durum Notu (Opsiyonel)</label>
+              <input
+                type="text"
+                id="applicantNote"
+                name="note"
+                class="field__input"
+                placeholder="Örn: Sınava 2 ay var, vardiyalı çalışıyorum, kilo sınırdayım"
+              >
+            </div>
+
+            <p class="form-error" id="formError" role="alert"></p>
+
+            <button type="submit" class="btn btn-tactical-primary btn--full">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.15 1.59 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.72 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.43-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.87 9.87 0 0 1-1.51-5.27c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.45 9.91-9.9 9.91Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>WhatsApp'tan Ön Başvuru Gönder</span>
+              <span aria-hidden="true">→</span>
+            </button>
+
+            <p class="apply-guarantee">
+              Ön başvuru bağlayıcı değildir ve ödeme alınmaz. Önce durumun değerlendirilir, uygunsa başlangıç planlanır.
+            </p>
+
+            <!-- Katlanabilir Canlı Mesaj Önizleme & Kopyalama (CTA'yı aşağı itmeden şeffaflık) -->
+            <details class="wa-preview-details">
+              <summary>
+                <span>Gönderilecek Mesajı Önizle / Kopyala</span>
+                <span aria-hidden="true">▾</span>
+              </summary>
+              <div class="wa-preview__inner">
+                <pre class="wa-preview__text" id="waMessagePreview"></pre>
+                <button type="button" class="wa-preview__copy" id="copyMessageBtn">Mesajı Kopyala</button>
+              </div>
+            </details>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <div class="camo-stripe" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand__mark">
+            <img src="assets/images/hk-logo.svg" alt="Hamit Kağıncı Logo" class="brand__logo-img" width="38" height="38">
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">HAMİT KAĞINCI</span>
+            <span class="brand__handle">FİZİKİ YETERLİLİK KOÇLUĞU</span>
+          </span>
+        </div>
+
+        <div class="footer-socials" aria-label="Sosyal medya">
+          <a href="https://www.instagram.com/sporcukuryee" target="_blank" rel="noopener noreferrer" class="social-icon-btn social-icon-btn--lg" aria-label="Instagram" title="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="footer-disclaimer">
+        Bilgilendirme: Bu web sitesi Emniyet Genel Müdürlüğü, Polis Akademisi, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı ile bağlantılı resmi bir kurum sitesi değildir. Bireysel fiziki yeterlilik, parkur ve kondisyon hazırlık koçluğu hizmeti sunar. Resmi sınav takvimi ve güncel baraj puanları için ilgili kurumların resmi duyuruları esas alınmalıdır.
+      </p>
+
+      <div class="footer-copy">© <span id="currentYear">2026</span> Hamit Kağıncı. Tüm hakları saklıdır.</div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       MOBİL ADAPTİF SABİT ALT BAR (Hero, Aktif Quiz ve Form Dışında Görünür)
+       ====================================================================== -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar" aria-hidden="true">
+    <div class="mobile-sticky-bar__info">
+      <span class="mobile-sticky-bar__status">
+        <span class="eyebrow-dot eyebrow-dot--ready" aria-hidden="true"></span>
+        <span id="stickyStatusText">1:1 KONTENJAN AÇIK</span>
+      </span>
+      <span class="mobile-sticky-bar__sub" id="stickySubText">POMEM · 45 Sn Ücretsiz Analiz</span>
+    </div>
+    <a href="#hazirlik-testi" class="btn btn-tactical-primary mobile-sticky-bar__cta" id="stickyCtaBtn">
+      45 Sn Analiz →
+    </a>
+  </div>
+
+  <!-- Toast Bildirimi -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

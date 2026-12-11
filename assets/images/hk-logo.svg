@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <!-- Dış Taktik Kalkan Çerçevesi -->
+  <path d="M32 3L57 12V33C57 47.2 46.4 56.8 32 61C17.6 56.8 7 47.2 7 33V12L32 3Z" fill="#1A1F18" stroke="#D4C5A3" stroke-width="2.4" stroke-linejoin="miter"/>
+  <!-- İç Askeri Haki Kalkan Katmanı -->
+  <path d="M32 7.6L52.8 15.1V32.7C52.8 44.3 44 52.3 32 56.1C20 52.3 11.2 44.3 11.2 32.7V15.1L32 7.6Z" fill="#232A20" stroke="#46543E" stroke-width="1.4"/>
+  <!-- Üst Taktik Çift Chevron (Amber) -->
+  <path d="M23 19.5L32 13.5L41 19.5" stroke="#E09F24" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M26.5 23L32 19.2L37.5 23" stroke="#D4C5A3" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- HK Geometrik Monogram -->
+  <!-- H -->
+  <path d="M18.5 28V44.5M18.5 36.2H27.5M27.5 28V44.5" stroke="#F2EFE6" stroke-width="3.2" stroke-linecap="square"/>
+  <!-- K -->
+  <path d="M35.5 28V44.5M45.5 28.5L36.5 36.5L45.8 44.2" stroke="#F2EFE6" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Alt Taktik Nişan Noktası -->
+  <rect x="29.8" y="48.5" width="4.4" height="4.4" transform="rotate(45 32 50.7)" fill="#E09F24"/>
+</svg>
